@@ -1,5 +1,5 @@
 # AI-Powered Caption & SEO Generator
-📌 Overview:
+📌 Overview
 
 Creating content for Instagram and e-commerce is often time-consuming:
 - Crafting catchy captions
@@ -8,7 +8,7 @@ Creating content for Instagram and e-commerce is often time-consuming:
 
 The idea is to leverage Generative AI to streamline the process, add intelligence, and scale with ease.
 
-🚀 What It Does:
+🚀 What It Does
 
 - Image → Text: Upload a product photo and get an instant description.
 - Caption Generator: Generates captions in multiple lengths and tones.
